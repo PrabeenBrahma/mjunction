@@ -10,9 +10,9 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>Mjunction_Test</artifactId>
+	<artifactId>loginservice</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Mjunction_Test</name>
+	<name>loginservice</name>
 	<description>Demo project for Spring Boot</description>
 	<properties>
 		<java.version>17</java.version>
